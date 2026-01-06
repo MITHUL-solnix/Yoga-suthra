@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "title": "hata yoga",
+        "dsc": "This title emphasizes the idea of achieving holistic health and radiance through the practice of yoga",
+        "img": "public/images/hata.jpg",
+        "long_dsc": "yoga"
+    },
+    {
+        "id": 2,
+        "title": "yin yoga",
+        "dsc": "TSome people hate going to workshops. Done wrong, they can be a huge waste of time and money",
+        "img": "public/images/yin yoga 2.jpg",
+        "long_dsc": "Managing a yoga festival involves a combination of logistical, organizational, and promotional tasks. Whether you're planning a small local yoga festival or a larger-scale event, here's a step-by-step guide to help you with yoga festival management:"
+    },
+    {
+        "id": 3,
+        "title": "Yoga restorative ",
+        "dsc": "Planning a yoga retreat requires attention to detail, excellent organization, and a deep understanding ",
+        "img": "public/images/yogarestorative.jpg",
+        "long_dsc": "Planning a yoga retreat requires attention to detail, excellent organization, and a deep understanding of the needs and desires of your target audience. With careful planning and execution, you can create a transformative and memorable experience for your retreat participants."
+    },
+    {
+        "id": 4,
+        "title": "Yoga kundalini",
+        "dsc": "This title emphasizes the idea of achieving holistic health and radiance through the practice of yoga",
+        "img": "public/images/yoga kundalini 2.jpg",
+        "long_dsc": "This title emphasizes the idea of achieving holistic health and radiance through the practice of yoga, which aligns with the wellness aspects of yoga. Feel free to adapt it to suit the specific focus and goals of your program."
+    },
+    {
+        "id": 5,
+        "title": "yoga postioning",
+        "dsc": "TSome people hate going to workshops. Done wrong, they can be a huge waste of time and money",
+        "img": "public/images/yoga conditioning.jpg",
+        "long_dsc": "TSome people hate going to workshops. Done wrong, they can be a huge waste of time and money. However, if they're planned well, they can be incredibly valuable for everyone involved. Workshops are great for brainstorming, interactive learning, building relationships, and problem-solving. This is why advance planning is critical."
+    },
+    {
+        "id": 6,
+        "title": "power yoga",
+        "dsc": "Being a yoga teacher requires a lot of self promotion and preparation for classes. Whether you get a ",
+        "img": "public/images/power yoga.jpg",
+        "long_dsc": "Being a yoga teacher requires a lot of self promotion and preparation for classes. Whether you get yourself a regular gig at a yoga studio or go completely free lance you’ll have to self promote your classes, style, skills, and experience. And then once you get in the studio, you’ll have to deliver. Here are my top tech teacher tools to help you be"
+    },
+    {
+        "id": 7,
+        "title": "Vinyasa Flow",
+        "dsc": "YOGA",
+        "img": "public/images/Vinyasa.jpg",
+        "long_dsc": "Vinyasa Flow is a dynamic and fluid style of yoga that synchronizes breath with movement. It involves a series of poses that flow seamlessly from one to the next, creating a continuous and rhythmic practice. Vinyasa Flow is known for its emphasis on creativity, allowing practitioners to explore different sequences and variations while maintaining a focus on breath awareness."
+    },
+    {
+        "id": 8,
+        "title": "yoga prenatal",
+        "dsc": "YOGA",
+        "img": "public/images/yoga prenatal.jpg",
+        "long_dsc": "Prenatal yoga is a gentle form of yoga adapted for pregnancy that combines stretching, mental centering, and focused breathing to support both physical comfort and emotional wellbeing during pregnancy."
+    },
+    {
+        "id": 9,
+        "title": "Yoga Therapy",
+        "dsc": "Therapeutic yoga applies yoga techniques to address specific physical and mental health conditions.",
+        "img": "public/images/therapy.jpg",
+        "long_dsc": "Yoga therapy is a personalized approach to healing that integrates mind, body, and spirit. It utilizes poses, breathing techniques, and meditation to alleviate symptoms of various ailments, improve physical function, and enhance overall well-being. It is particularly effective for chronic pain, stress management, and injury rehabilitation."
+    }
+]

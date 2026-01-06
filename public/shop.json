@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "img": "public\images\products\pro_1.jpg",
+        "price": 19.99,
+        "rating": 4.5,
+        "dsc": "Yoga Comfort Blue Mat.A yoga mat is a piece of equipment used for practicing yoga and other exercises",
+        "title":"Yoga Comfort Blue Mat"
+    },
+    {
+        "id": 2,
+        "img": "public\images\products\pro_2.jpg",
+        "price": 24.99,
+        "rating": 4.2,
+        "dsc": "Denim loafers refer to a type of footwear that combines the style and design of loafers with denim fabric.",
+        "title":"Denim Loafers"
+    },
+    {
+        "id": 3,
+        "img": "public/images/products/pro_3.jpg",
+        "price": 14.99,
+        "rating": 4.0,
+        "dsc": "Strip tights can have a variety of striped patterns, including thin pinstripes, wide stripes, diagonal stripes",
+        "title":"Strip Tights"
+    },
+    {
+        "id": 4,
+        "img": "public\\images\\products\\pro_4.jpg",
+        "price": 29.99,
+        "rating": 4.8,
+        "dsc": "If you have a specific yoga exercise or pose in mind and need information about it, please provide more details.",
+        "title":"Yoga Rush-up"
+    },
+    {
+        "id": 5,
+        "img": "public/images/products/pro_4.jpg",
+        "price": 29.99,
+        "rating": 4.8,
+        "dsc": "Casual loafers are a type of footwear that combines the comfort and slip-on style of loafers with a more relaxed.",
+        "title":"Casual Loafers"
+    },
+    {
+        "id": 6,
+        "img": "public/images/products/pro_6.jpg",
+        "price": 29.99,
+        "rating": 4.8,
+        "dsc": "Slim tank tops are available in a wide range of colors, from classic neutrals to vibrant shades. They may also feature .",
+        "title":"Slim Tank Top"
+    },
+    {
+        "id": 7,
+        "img": "https://i.ibb.co/JBMjvtq/pdt17-daf65ae0-6b3c-46e2-b30e-4a429b343aa6-600x.webp",
+        "price": 29.99,
+        "rating": 4.8,
+        "dsc": "Blue sneakers can be found in various shades of blue, ranging from light and pastel blues to deep navy or royal blue. ",
+        "title":"Blue Sneakers"
+    },
+    {
+        "id": 8,
+        "img": "public/images/products/pro_5.jpg",
+        "price": 29.99,
+        "rating": 4.8,
+        "dsc": "Yoga mats can be made from various materials, including PVC, TPE, rubber, cork, or other eco-friendly materials",
+        "title":"Yoga comfort green mat"
+    }
+   
+   
+]
