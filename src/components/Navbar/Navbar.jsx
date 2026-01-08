@@ -55,13 +55,13 @@ const Navbar = () => {
 
 
   return (
-    <div className="relative bg-sun shadow-none">
+    <div className="sticky top-0 z-50 glass-navbar shadow-none transition-all duration-300">
       <div className="max-w-screen-xl mx-auto md:px-2">
-        <div className="px-4 md:px-4 lg:px-4 bg-none z-30 relative ">
+        <div className="px-4 md:px-4 lg:px-4 bg-none relative ">
           <div className="navbar flex justify-between items-center ">
             <div className="flex items-center py-2 relative">
               <div className="p-0 z-40 bg-transparent">
-                <div className="w-20 h-20 md:w-22 md:h-22 lg:w-24 lg:h-24 rounded-full overflow-hidden bg-white shadow-sm flex items-center justify-center">
+                <div className="w-16 h-16 md:w-18 md:h-18 lg:w-20 lg:h-20 squircle overflow-hidden bg-white/80 backdrop-blur-md shadow-sm flex items-center justify-center transition-transform hover:scale-105">
                   <img
                     className="w-full h-full object-contain p-2"
                     src="/images/newyogasuthralogo.jpeg"
@@ -76,7 +76,7 @@ const Navbar = () => {
                 <label tabIndex={1} className="btn btn-ghost lg:hidden">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="h-[50px] text-neutral-800 w-[50px]"
+                    className="h-8 w-8 text-neutral-800"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -92,89 +92,78 @@ const Navbar = () => {
 
                 <ul
                   tabIndex={0}
-                  className=" menus menu-sm dropdown-content text-neutral-800 py-4 z-[10] rounded-box -left-20 shadow-md bg-sun"
+                  className="menus menu-sm dropdown-content text-neutral-800 py-4 z-[10] rounded-3xl -left-20 shadow-2xl glass-card backdrop-blur-2xl"
                 >
-                  <li className="text-4xl px-3">{home}</li>
-                  <li className="text-4xl px-3">{shop}</li>
-                  <li className="text-4xl px-3">{trainer}</li>
-                  <li className="text-4xl px-3">{classes}</li>
-                  <li className="text-4xl px-3">{yogasuthra}</li>
-                  <li className="text-4xl px-3">{booking }</li>
+                  <li className="text-xl px-3">{home}</li>
+                  <li className="text-xl px-3">{shop}</li>
+                  <li className="text-xl px-3">{trainer}</li>
+                  <li className="text-xl px-3">{classes}</li>
+                  <li className="text-xl px-3">{yogasuthra}</li>
+                  <li className="text-xl px-3">{booking }</li>
 
 
                   {user ? (
-                    <>
+                    <li className="mt-4 px-3">
                       <Link
                         onClick={handelLogout}
-                        className=" py-2 px-4 rounded-full font-bold bg-white text-gray-500 md:ml-4 lg:ml-6"
+                        className="py-2 px-6 rounded-full font-bold bg-brand text-white text-center"
                       >
                         Logout
                       </Link>
-                    </>
+                    </li>
                   ) : (
-                    <>
+                    <li className="mt-4 px-3">
                       <Link
                         to="/login"
-                        className=" py-2 px-4 rounded-full font-bold bg-white text-gray-500 md:ml-4 lg:ml-6"
+                        className="py-2 px-6 rounded-full font-bold bg-brand text-white text-center"
                       >
                         Login
                       </Link>
-                    </>
+                    </li>
                   )}
                 </ul>
               </div>
             </div>
 
             <div className="navbar-center hidden lg:flex">
-              <ul className=" menu-horizontal flex items-center px-4 gap-8 lg:gap-12 text-neutral-800 font-medium md:font-bold tracking-wide">
-                <li className="">{home}</li>
-                <li className="">{shop}</li>
-                <li className="">{trainer}</li>
-                <li className="">{classes}</li>
-                <li className="">{yogasuthra}</li>
-                <li className="">{booking}</li>
+              <ul className="menu-horizontal flex items-center px-4 gap-6 lg:gap-10 text-neutral-900 font-bold tracking-tight">
+                <li className="hover:text-brand transition-colors">{home}</li>
+                <li className="hover:text-brand transition-colors">{shop}</li>
+                <li className="hover:text-brand transition-colors">{trainer}</li>
+                <li className="hover:text-brand transition-colors">{classes}</li>
+                <li className="hover:text-brand transition-colors">{yogasuthra}</li>
+                <li className="hover:text-brand transition-colors">{booking}</li>
 
 
                 {user ? (
-                  <>
-                    <label tabIndex={0} className="btn btn-ghost btn-circle avatar">
-                      {user ? (
-                        <>
-                          <div className="w-10 rounded-full flex items-center">
-                            <img
-                              src={
-                                user.photoURL == null
-                                  ? "https://i.ibb.co/2vkJbGD/images.png"
-                                  : user.photoURL
-                              }
-                              alt=""
-                            />
-                          </div>
-                          <p className="font-mono">
-                            {user.displayName == null ? "MR" : user.displayName}
-                          </p>
-                        </>
-                      ) : (
-                        <></>
-                      )}
-                    </label>
-
+                  <div className="flex items-center gap-4 ml-6">
+                    <div className="avatar online">
+                      <div className="w-10 squircle-sm ring ring-brand ring-offset-base-100 ring-offset-2">
+                        <img
+                          src={
+                            user.photoURL == null
+                              ? "https://i.ibb.co/2vkJbGD/images.png"
+                              : user.photoURL
+                          }
+                          alt=""
+                        />
+                      </div>
+                    </div>
+                    
                     <Link
                       onClick={handelLogout}
-                      className=" py-2 px-4 rounded-full font-bold bg-white text-gray-500 md:ml-4 lg:ml-6"
+                      className="py-2 px-5 rounded-full font-bold bg-brand text-white hover:bg-brand-dark transition-all transform hover:scale-105 active:scale-95 shadow-lg shadow-brand/20"
                     >
                       Logout
                     </Link>
-                  </>
+                  </div>
                 ) : (
-                  <>
-                    <Link
-                      to="/login"
-                      className=" py-2 px-4 rounded-full font-bold bg-white text-gray-500 md:ml-4 lg:ml-6"
-                    >
-                      Login
-                    </Link>
-                  </>
+                  <Link
+                    to="/login"
+                    className="py-2 px-6 rounded-full font-bold bg-brand text-white hover:bg-brand-dark transition-all transform hover:scale-105 active:scale-95 ml-6 shadow-lg shadow-brand/20"
+                  >
+                    Login
+                  </Link>
                 )}
               </ul>
             </div>

@@ -10,9 +10,9 @@ const Product = ({ product }) => {
                 <figure><img src={img} alt="Shoes" /></figure>
                 <div className="card-body">
                   <h2 className="card-title font-bold text-gray-600">{title}</h2>
-                  <p className="text-gray-400">{dsc}</p>
+                  <p className="text-orange-400">{dsc}</p>
+                    <h1 className="text-2xl font-medium text-[#DC2C5C]">₹{price}</h1>
                   <div className="card-actions flex justify-between items-center">
-                    <h1 className="text-2xl font-medium text-[#DC2C5C]">${price}</h1>
                     <button className="btn bg-white border-[#DC2C5C] hover:text-white outline-none hover:bg-[#DC2C5C]">Buy Now</button>
                   </div>
                 </div>

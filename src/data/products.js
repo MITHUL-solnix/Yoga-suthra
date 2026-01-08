@@ -5,7 +5,7 @@ export const products = [
   {
     id: 1,
     img: "/images/products/pro_1.jpg",
-    price: 0,
+    price: 299,
     rating: 5,
     dsc: "Agasthya Taila Suthra",
     title: "Agasthya Taila Suthra",
@@ -13,7 +13,7 @@ export const products = [
   {
     id: 2,
     img: "/images/products/pro_2.jpg",
-    price: 0,
+    price: 299,
     rating: 5,
     dsc: "Surya Marmani Taila Suthra",
     title: "Surya Marmani Taila Suthra",
@@ -21,7 +21,7 @@ export const products = [
   {
     id: 3,
     img: "/images/products/pro_3.jpg",
-    price: 0,
+    price: 299,
     rating: 5,
     dsc: "Vatharinashini Taila Suthra",
     title: "Vatharinashini Taila Suthra",
@@ -29,7 +29,7 @@ export const products = [
   {
     id: 4,
     img: "/images/products/pro_4.jpg",
-    price: 0,
+    price: 299,
     rating: 5,
     dsc: "Shirokesha Taila Suthra",
     title: "Shirokesha Taila Suthra",
@@ -37,7 +37,7 @@ export const products = [
   {
     id: 5,
     img: "/images/products/pro_5.jpg",
-    price: 0,
+    price: 299,
     rating: 5,
     dsc: "Siddha Marma Taila Suthra",
     title: "Siddha Marma Taila Suthra",

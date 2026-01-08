@@ -46,7 +46,7 @@ export default function Class() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
         {/* Services Section */}
         <div className="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
-          <h2 className="text-3xl font-extrabold text-neutral-800 mb-6 border-b pb-2">Services</h2>
+          <h2 className="text-3xl font-extrabold text-orange-400 mb-6 border-b pb-2">Services</h2>
 
           <div className="form-control w-full mb-4">
             <label className="label">
@@ -57,7 +57,7 @@ export default function Class() {
               value={selectedService}
               onChange={(e) => setSelectedService(e.target.value)}
             >
-              <option value="" disabled>Select a service...</option>
+              <option value="" disabled >Select a service...</option>
               {services.map((s) => (
                 <option key={s.id} value={s.id}>{s.title}</option>
               ))}
@@ -84,7 +84,7 @@ export default function Class() {
 
         {/* Treatments Section */}
         <div className="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
-          <h2 className="text-3xl font-extrabold text-neutral-800 mb-6 border-b pb-2">Treatments</h2>
+          <h2 className="text-3xl font-extrabold text-orange-400 mb-6 border-b pb-2">Treatments</h2>
 
           <div className="form-control w-full mb-4">
             <label className="label">
