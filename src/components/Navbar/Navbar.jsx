@@ -55,12 +55,12 @@ const Navbar = () => {
 
 
   return (
-    <div className="sticky top-0 z-50 glass-navbar shadow-none transition-all duration-300">
+    <div className="top-0 z-50 orange-navbar transition-all duration-300">
       <div className="max-w-screen-xl mx-auto md:px-2">
-        <div className="px-4 md:px-4 lg:px-4 bg-none relative ">
+        <div className="px-4 md:px-4 lg:px-4 relative ">
           <div className="navbar flex justify-between items-center ">
             <div className="flex items-center py-2 relative">
-              <div className="p-0 z-40 bg-transparent">
+              <div className="p-0 z-40">
                 <div className="w-16 h-16 md:w-18 md:h-18 lg:w-20 lg:h-20 squircle overflow-hidden bg-white/80 backdrop-blur-md shadow-sm flex items-center justify-center transition-transform hover:scale-105">
                   <img
                     className="w-full h-full object-contain p-2"

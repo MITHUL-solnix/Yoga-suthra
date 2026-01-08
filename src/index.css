@@ -44,7 +44,7 @@ body {
     overflow-x: hidden;
 }
 .glass3d { 
-  --filter-glass3d: blur(32px) brightness(0.85) saturate(2.5); 
+  --filter-glass3d: blur(0px) brightness(0.85) saturate(2.5); 
   --color-glass3d: hsl(189 80% 10% / 0.2); 
   --noise-glass3d: url("https://www.transparenttextures.com/patterns/egg-shell.png"); 
 
@@ -98,3 +98,40 @@ body {
   position: relative; 
   z-index: 6; 
 }
+.glass-orange {
+  --filter-glass3d: blur(10px) brightness(1.05) saturate(1.4);
+  --color-glass3d: hsl(22°, 100%, 65%); 
+}
+.glass-navbar {
+  position: relative;
+  background: rgba(255, 255, 255, 0.55); /* milky glass */
+  backdrop-filter: blur(6px) saturate(1.2);
+  -webkit-backdrop-filter: blur(6px) saturate(1.2);
+
+  /* subtle grain */
+  background-image: url("https://www.transparenttextures.com/patterns/egg-shell.png");
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+.orange-navbar {
+  background: rgba(255, 139, 75, 0.85); /* #FF8B4B with transparency */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  box-shadow:
+    0 8px 20px rgba(255, 145, 77, 0.85);
+}
+.shiny-orange-navbar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background: linear-gradient(
+    120deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.35),
+    transparent 65%
+  );
+}
+
