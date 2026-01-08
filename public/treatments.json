@@ -3,43 +3,43 @@
         "id": 1,
         "title": "Garbage free leads to disease free",
         "dsc": "Keeping the body free of accumulated toxins is the first step towards a disease-free life. Regular cleansing helps maintain balance.",
-        "img": "/images/therapy.jpg"
+        "img": "/public/images/treatment2 (1).jpg"
     },
     {
         "id": 2,
         "title": "Relief medication treatment",
         "dsc": "Immediate relief therapies designed to alleviate acute symptoms and provide comfort while addressing root causes.",
-        "img": "/images/therapy.jpg"
+        "img": "/public/images/treatment2 (2).jpg"
     },
     {
         "id": 3,
         "title": "Treat body and mind for disease free life",
         "dsc": "A holistic approach that addresses both physical ailments and mental stressors to ensure complete well-being.",
-        "img": "/images/therapy.jpg"
+        "img": "/public/images/treatment3.jpg"
     },
     {
         "id": 4,
         "title": "Disease free life without medicine and mantras",
         "dsc": "Focusing on natural lifestyle changes and yogic practices to maintain health without reliance on external aids.",
-        "img": "/images/therapy.jpg"
+        "img": "/public/images/treatment4.jpg"
     },
     {
         "id": 5,
         "title": "Manthras and Thantras help disease control",
         "dsc": "Utilizing ancient sound vibrations and techniques to influence the energy body and support disease control.",
-        "img": "/images/therapy.jpg"
+        "img": "/public/images/treatment5.jpg"
     },
     {
         "id": 6,
         "title": "Treatment utilizing principles of five elements",
         "dsc": "Balancing the five elements (Earth, Water, Fire, Air, Space) within the body to restore health and harmony.",
-        "img": "/images/therapy.jpg"
+        "img": "/public/images/treatment2 (2).jpg"
     },
     {
         "id": 7,
         "title": "Treatment with water",
         "dsc": "Hydrotherapy techniques using water at various temperatures and forms to heal injuries and boost immunity.",
-        "img": "/images/therapy.jpg"
+        "img": "/public/images/treatment2 (2).jpg"
     },
     {
         "id": 8,
