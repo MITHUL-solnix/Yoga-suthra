@@ -1,0 +1,189 @@
+[
+  {
+    "id": "17",
+    "title": "Kayakalpa Treatment",
+    "dsc": "Rejuvenation therapy aimed at reversing the aging process and restoring youthfulness and vitality.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774963356433-645912038.jpg",
+    "created_at": "2026-03-31T13:22:43.313Z"
+  },
+  {
+    "id": "16",
+    "title": "Ottamooli treatment",
+    "dsc": "Traditional single-herb remedies known for their potent effectiveness in treating specific ailments.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774963320788-993356766.jpg",
+    "created_at": "2026-03-31T13:22:03.751Z"
+  },
+  {
+    "id": "15",
+    "title": "Treatment with water",
+    "dsc": "Hydrotherapy techniques using water at various temperatures and forms to heal injuries and boost immunity.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774963252324-720128541.jpg",
+    "created_at": "2026-03-31T13:20:55.111Z"
+  },
+  {
+    "id": "14",
+    "title": "Treatment utilizing principles of five elements",
+    "dsc": "Balancing the five elements (Earth, Water, Fire, wood, metal) within the body to restore health and harmony.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774963211457-758819880.jpg",
+    "created_at": "2026-03-31T13:20:14.133Z"
+  },
+  {
+    "id": "13",
+    "title": "Manthras and Thantras help disease control",
+    "dsc": "Utilizing ancient sound vibrations and techniques to influence the energy body and support disease control.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774953092313-440482910.jpg",
+    "created_at": "2026-03-31T10:31:35.023Z"
+  },
+  {
+    "id": "12",
+    "title": "Disease free life without medicine and mantras",
+    "dsc": "Focusing on natural lifestyle changes and yogic practices to maintain health without reliance on external aids.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774953049116-216825935.jpg",
+    "created_at": "2026-03-31T10:30:51.773Z"
+  },
+  {
+    "id": "11",
+    "title": "Treat body and mind for disease free life",
+    "dsc": "A holistic approach that addresses both physical ailments and mental stressors to ensure complete well-being.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774952993997-191806345.jpg",
+    "created_at": "2026-03-31T10:29:57.510Z"
+  },
+  {
+    "id": "10",
+    "title": "Relief medication treatment",
+    "dsc": "Immediate relief therapies designed to alleviate acute symptoms and provide comfort while addressing root causes.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774952945279-761987826.jpg",
+    "created_at": "2026-03-31T10:29:08.005Z"
+  },
+  {
+    "id": "9",
+    "title": "Garbage free leads to disease free",
+    "dsc": "Keeping the body free of accumulated toxins is the first step towards a disease-free life. Regular cleansing helps maintain balance",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "treatment",
+    "img": "http://localhost:4242/uploads/1774952906761-806753655.jpg",
+    "created_at": "2026-03-31T10:28:27.022Z"
+  },
+  {
+    "id": "8",
+    "title": "yoga prenatal",
+    "dsc": "Prenatal Yoga is a gentle form of yoga designed specifically for pregnant women to support physical and emotional well-being.\nIt focuses on safe poses, breathing, and relaxation techniques to prepare the body for childbirth and reduce discomfort.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "service",
+    "img": "http://localhost:4242/uploads/1774949734160-126991316.jpg",
+    "created_at": "2026-03-31T09:35:36.752Z"
+  },
+  {
+    "id": "7",
+    "title": "Vinyasa Flow",
+    "dsc": "Vinyasa Flow is a dynamic style of yoga where movements are smoothly linked with breath in a continuous sequence.\nIt builds strength, flexibility, and focus while creating a fluid, meditative flow between poses.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "service",
+    "img": "http://localhost:4242/uploads/1774949680077-769853266.jpg",
+    "created_at": "2026-03-31T09:34:45.439Z"
+  },
+  {
+    "id": "6",
+    "title": "power yoga",
+    "dsc": "Power Yoga is a fast-paced, fitness-focused style of yoga that builds strength, endurance, and flexibility.\nIt involves dynamic movements and flowing sequences, offering a more intense workout compared to traditional yoga styles.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "service",
+    "img": "http://localhost:4242/uploads/1774949629756-734199747.jpg",
+    "created_at": "2026-03-31T09:33:55.362Z"
+  },
+  {
+    "id": "5",
+    "title": "yoga postioning",
+    "dsc": "Yoga Positioning refers to the proper alignment of the body in each yoga pose to ensure safety and effectiveness.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "service",
+    "img": "http://localhost:4242/uploads/1774949578160-239232191.jpg",
+    "created_at": "2026-03-31T09:33:01.277Z"
+  },
+  {
+    "id": "4",
+    "title": "Yoga kundalini",
+    "dsc": "Kundalini Yoga is a spiritual form of yoga that combines movement, breathwork, chanting, and meditation to awaken inner energy.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "service",
+    "img": "http://localhost:4242/uploads/1774949524350-345320710.jpg",
+    "created_at": "2026-03-31T09:32:07.042Z"
+  },
+  {
+    "id": "3",
+    "title": "Yoga restorative",
+    "dsc": "Restorative Yoga is a gentle, calming style of yoga that uses props to support the body in restful poses.\nIt focuses on deep relaxation, stress relief, and healing by allowing the body and mind to fully unwind.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "service",
+    "img": "http://localhost:4242/uploads/1774949471071-465096119.jpg",
+    "created_at": "2026-03-31T09:31:14.652Z"
+  },
+  {
+    "id": "2",
+    "title": "yin yoga",
+    "dsc": "Yin Yoga is a slow-paced style of yoga where poses are held for longer periods to deeply stretch connective tissues.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "service",
+    "img": "http://localhost:4242/uploads/1774949422535-240140027.jpg",
+    "created_at": "2026-03-31T09:30:22.742Z"
+  },
+  {
+    "id": "1",
+    "title": "hata yoga",
+    "dsc": "Hatha Yoga is a traditional form of yoga that focuses on physical postures, breathing techniques, and relaxation.",
+    "long_dsc": "",
+    "price": "500",
+    "discount": "0",
+    "category": "service",
+    "img": "http://localhost:4242/uploads/1774949361934-302355610.jpg",
+    "created_at": "2026-03-31T09:29:22.203Z"
+  }
+]
