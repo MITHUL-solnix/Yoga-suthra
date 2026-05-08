@@ -11,7 +11,7 @@ import Subscribe from "../components/Subscribe/Subscribe";
 
 import Support from "../components/Support/Support";
 import Treatments from "../components/Treatments/Treatments";
-
+import AsanaLibrary from "../components/Home/AsanaLibrary";
 
 
 const Home = () => {
@@ -25,6 +25,7 @@ const Home = () => {
             <Healthy></Healthy>
             <Services></Services>
             <Treatments></Treatments>
+            <AsanaLibrary />
             <Enhances></Enhances>
             <Blogs></Blogs>
             <Support></Support>

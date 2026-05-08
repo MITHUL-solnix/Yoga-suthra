@@ -1,0 +1,7 @@
+export const philosophy = {
+    "eight limbs of yoga": "According to Patanjali, the path of yoga consists of eight stages (limbs):\n1. **Yama**: Ethical standards and sense of integrity.\n2. **Niyama**: Self-discipline and spiritual observances.\n3. **Asana**: Physical postures.\n4. **Pranayama**: Breath control.\n5. **Pratyahara**: Sensory transcendence.\n6. **Dharana**: Concentration.\n7. **Dhyana**: Meditation.\n8. **Samadhi**: State of ecstasy or enlightenment.",
+    "yamas": "The five Yamas (Restraints) are:\n- **Ahimsa**: Non-violence.\n- **Satya**: Truthfulness.\n- **Asteya**: Non-stealing.\n- **Brahmacharya**: Right use of energy.\n- **Aparigraha**: Non-greed.",
+    "niyamas": "The five Niyamas (Observances) are:\n- **Saucha**: Purity.\n- **Santosha**: Contentment.\n- **Tapas**: Discipline/Heat.\n- **Svadhyaya**: Self-study.\n- **Ishvara Pranidhana**: Surrender to a higher power.",
+    "chakras": "Chakras are the seven main energy centers in the body:\n1. **Root (Muladhara)**: Grounding and survival.\n2. **Sacral (Svadhisthana)**: Creativity and sexuality.\n3. **Solar Plexus (Manipura)**: Power and confidence.\n4. **Heart (Anahata)**: Love and compassion.\n5. **Throat (Vishuddha)**: Communication.\n6. **Third Eye (Ajna)**: Intuition.\n7. **Crown (Sahasrara)**: Spiritual connection.",
+    "prana": "Prana is the vital life force or energy that permeates the universe and flows through the body via 'Nadis' (energy channels)."
+};

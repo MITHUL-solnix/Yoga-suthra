@@ -24,12 +24,13 @@ const Blogs = () => {
                 </div>
 
                 <h1 className="text-4xl font-bold">OUR ARTICLES</h1>
-                <p className="text-lg text-gray-500 mt-5">Curated articles about yogic philosophy, therapies and practices to help you understand Yogasuthra's approach and benefits.</p>
+                <p className="text-lg text-gray-500 mt-5">Curated articles about yogic philosophy, therapies and practices to help you understand Yogasuthra&apos;s approach and benefits.</p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 px-4">
                 {articles.slice(0, 4).map((a, i) => (
-                    <div key={a.slug} data-aos={i % 2 === 0 ? "fade-up-right" : "fade-up-left"} className="bg-base-100 border rounded-lg overflow-hidden">
-                        <div className="p-6">
+                    <div key={a.slug} data-aos={i % 2 === 0 ? "fade-up-right" : "fade-up-left"} className="bg-base-100 border rounded-lg overflow-hidden flex flex-col">
+                        <img src={a.image} alt={a.title} className="w-full h-48 object-cover" />
+                        <div className="p-6 flex-grow">
                             <div className="flex justify-between items-center text-sm text-neutral-400 mb-3">
                                 <div className="flex items-center gap-2"><BsCalendar2 className="text-accent text-lg" /><span>{a.date}</span></div>
                                 <div className="flex items-center gap-2"><FaUser className="text-[#ED0B5A] text-lg" /><span>Yogasuthra</span></div>

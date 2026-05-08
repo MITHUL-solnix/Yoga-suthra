@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import Aos from "aos";
 import 'aos/dist/aos.css';
 
-const ServiceCard = ({ service }) => {
+const ServiceCard = ({ service, customLink }) => {
   useEffect(() => {
     Aos.init({ duration: 2000 });
   }, []);
@@ -25,7 +25,7 @@ const ServiceCard = ({ service }) => {
           <h2 className="card-title font-bold text-gray-500">{title}</h2>
           <p className="text-md text-orange-400 font-semibold text-justify">
             {dsc}{" "}
-            <Link to={`/serviceDetail/${id}`} className="text-[#ED0B5A] underline font-bold">
+            <Link to={customLink || `/serviceDetail/${id}`} className="text-[#ED0B5A] underline font-bold">
               See Details.
             </Link>
           </p>

@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { FaFacebookF, FaTwitter, FaYoutube } from "react-icons/fa";
 
 
 const ContactStrip = () => {
@@ -18,8 +19,11 @@ const ContactStrip = () => {
           </a>
         </div>
 
-        <div className="text-neutral-700">
-          Follow us: <span className="ml-2">Facebook • Twitter • Youtube</span>
+        <div className="flex items-center text-neutral-700 gap-3">
+          <span>Follow us:</span>
+          <a href="#" className="hover:text-blue-600 transition"><FaFacebookF size={18} /></a>
+          <a href="#" className="hover:text-black transition"><FaTwitter size={18} /></a>
+          <a href="#" className="hover:text-red-600 transition"><FaYoutube size={20} /></a>
         </div>
 
         {/* ✅ New button (not in navbar) */}

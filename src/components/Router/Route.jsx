@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router-dom";
 /*import AboutUs from "../../Pages/AboutUs/AboutUs";*/
-// REMOVED: import Articles from "../../Pages/Blog/Blog";
+import Articles from "../../Pages/Articles/Articles";
 import ContactUs from "../../Pages/ContactUs/ContactUs";
 /*import Faq from "../../Pages/FAQ/Faq";*/
 import ContactPage from "../../Pages/ContactPage/ContactPage";
@@ -17,13 +17,21 @@ import Services from "../Services/Services";
 import Class from "../../Pages/Classes/Class";
 import BookingCalendar from "../../Pages/BookingCalendar/BookingCalendar";
 
-/*import PrivateRoute from "./PrivateRoute";*/
-// REMOVED: import ArticleDetail from "../../Pages/Articles/ArticleDetail";
+import PrivateRoute from "./PrivateRoute";
+import ArticleDetail from "../../Pages/Articles/ArticleDetail";
 import Trainer from "../../Pages/Trainer/Trainer";
+import TrainerDetails from "../../Pages/Trainer/TrainerDetails";
+import ChatbotPage from "../../Pages/ChatbotPage/ChatbotPage";
 
 // ✅ NEW: membership page (file name member.jsx)
 import Member from "../../Pages/Member/member";
+import Profile from "../../Pages/Profile/Profile";
 import Treatments from "../Treatments/Treatments";
+import TreatmentDetail from "../Treatments/TreatmentDetail";
+import AdminDashboard from "../../Pages/Admin/AdminDashboard";
+import AdminRoute from "./AdminRoute";
+import Checkout from "../../Pages/Checkout/Checkout";
+import JobApplication from "../../Pages/Jobs/JobApplication";
 
 const myCreateRoute = createBrowserRouter([
   {
@@ -47,6 +55,10 @@ const myCreateRoute = createBrowserRouter([
       {
         path: "/trainer",
         element: <Trainer></Trainer>,
+      },
+      {
+        path: "/trainer/:id",
+        element: <TrainerDetails></TrainerDetails>,
       },
       /*{
         path:'/aboutus',
@@ -80,7 +92,6 @@ const myCreateRoute = createBrowserRouter([
       {
         path: "/serviceDetail/:id",
         element: <ServiceDetail></ServiceDetail>,
-        loader: () => fetch("/services.json"),
       },
       {
         path: "/classes",
@@ -90,6 +101,14 @@ const myCreateRoute = createBrowserRouter([
         path: "/booking",
         element: <BookingCalendar></BookingCalendar>,
       },
+      {
+        path: "/articles",
+        element: <Articles></Articles>,
+      },
+      {
+        path: "/articles/:slug",
+        element: <ArticleDetail></ArticleDetail>,
+      },
 
 
       // ✅ NEW route for membership
@@ -98,8 +117,36 @@ const myCreateRoute = createBrowserRouter([
         element: <Member></Member>,
       },
       {
+        path: "/profile",
+        element: (
+          <PrivateRoute>
+            <Profile></Profile>
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/admin",
+        element: <AdminRoute><AdminDashboard></AdminDashboard></AdminRoute>,
+      },
+      {
         path: "/treatments",
         element: <Treatments></Treatments>,
+      },
+      {
+        path: "/treatmentDetail/:id",
+        element: <TreatmentDetail></TreatmentDetail>,
+      },
+      {
+        path: "/checkout",
+        element: <Checkout></Checkout>,
+      },
+      {
+        path: "/jobs",
+        element: <JobApplication></JobApplication>,
+      },
+      {
+        path: "/chat",
+        element: <ChatbotPage></ChatbotPage>,
       },
     ],
   },

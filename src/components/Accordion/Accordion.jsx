@@ -5,8 +5,8 @@ const AccordionItem = ({ title, content, isOpen, onClick }) => {
         <div className="mb-2">
             <button
                 className={`w-full flex justify-between items-center px-6 py-4 text-left transition-colors duration-300 font-bold uppercase tracking-wider ${isOpen
-                        ? 'bg-yellow-400 text-gray-800'
-                        : 'bg-[#e8e4d9] text-[#a07e5e] hover:bg-[#dcd8cc]'
+                    ? 'bg-yellow-400 text-gray-800'
+                    : 'bg-[#e8e4d9] text-[#a07e5e] hover:bg-[#dcd8cc]'
                     }`}
                 onClick={onClick}
             >
@@ -16,12 +16,13 @@ const AccordionItem = ({ title, content, isOpen, onClick }) => {
                 </span>
             </button>
             <div
-                className={`overflow-hidden transition-all duration-300 ease-in-out ${isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+                className={`overflow-hidden transition-all duration-500 ease-in-out ${isOpen ? 'max-h-[2000px] opacity-100' : 'max-h-0 opacity-0'
                     }`}
             >
-                <div className="p-6 bg-[#eae7de] text-gray-700 text-sm leading-relaxed">
-                    {content}
-                </div>
+                <div
+                    className="p-6 bg-[#eae7de] text-gray-700 text-lg leading-relaxed article-content"
+                    dangerouslySetInnerHTML={{ __html: content }}
+                />
             </div>
         </div>
     );

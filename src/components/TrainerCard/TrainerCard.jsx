@@ -5,17 +5,20 @@ export default function TrainerCard({ trainer }) {
   return (
     <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
       <img
-        src={trainer.image}
+        src={trainer.img || trainer.image}
         alt={trainer.name}
         className="w-full h-56 object-cover"
       />
 
       <div className="p-5">
         <h3 className="text-xl font-bold text-neutral-800">{trainer.name}</h3>
-        <p className="text-sm text-neutral-300 mt-1">{trainer.title}</p>
+        <p className="text-sm text-neutral-500 mt-1">{trainer.role || trainer.title}</p>
+        <p className="text-xs text-neutral-400 mt-2 line-clamp-2">{trainer.description || trainer.dsc}</p>
 
         <div className="mt-5 flex items-center justify-between">
-          <p className="text-xl font-bold text-brand">{trainer.fee}</p>
+          <p className="text-xl font-bold text-brand">
+            {trainer.price ? `₹${trainer.price} / session` : (trainer.fee || 'Contact for price')}
+          </p>
 
           {/* you can change this to Book Now / View Profile */}
           <Link

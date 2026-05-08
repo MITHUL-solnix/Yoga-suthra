@@ -13,10 +13,20 @@ const Treatments = () => {
     const visibleCount = 3;
 
     useEffect(() => {
-        fetch('/treatments.json')
+        fetch('/api/offerings?category=treatment')
             .then(res => res.json())
-            .then(data => setTreatmentsData(data))
-            .catch(err => console.error(err));
+            .then(data => {
+                if (Array.isArray(data)) {
+                    setTreatmentsData(data);
+                } else {
+                    console.error('API did not return an array:', data);
+                    setTreatmentsData([]);
+                }
+            })
+            .catch(err => {
+                console.error('Error fetching treatments:', err);
+                setTreatmentsData([]);
+            });
     }, []);
 
     const handlePrev = () => {
@@ -54,7 +64,7 @@ const Treatments = () => {
                 {/* Carousel Content */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 overflow-hidden transition-all duration-500 ease-in-out">
                     {treatmentsData.slice(currentIndex, currentIndex + visibleCount).map(treatment => (
-                        <ServiceCard key={treatment.id} service={treatment} />
+                        <ServiceCard key={treatment.id} service={treatment} customLink={`/treatmentDetail/${treatment.id}`} />
                     ))}
                 </div>
 

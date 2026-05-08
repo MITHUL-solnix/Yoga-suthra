@@ -22,7 +22,7 @@ export default function ClassCard({ cls }) {
           <p className="text-2xl font-black text-brand tracking-tighter">{cls.price}</p>
 
           <Link
-            to={`/classes/${cls.id}`}
+            to={cls.link || `/classes/${cls.id}`}
             className="px-6 py-2.5 rounded-full font-bold bg-brand text-white hover:bg-brand-dark transition-all transform hover:scale-105 active:scale-95 shadow-lg shadow-brand/20"
           >
             BOOK NOW

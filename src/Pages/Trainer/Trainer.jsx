@@ -3,14 +3,25 @@ import Aos from "aos";
 import "aos/dist/aos.css";
 
 import TrainerCard from "../../components/TrainerCard/TrainerCard";
-import { trainers as TRAINERS } from "../../data/trainers";
-
 export default function Trainer() {
+  const [trainers, setTrainers] = useState([]);
+
   useEffect(() => {
     Aos.init({ duration: 1000 });
+    fetchTrainers();
   }, []);
 
-  const [trainers] = useState(TRAINERS);
+  const fetchTrainers = async () => {
+    try {
+      const response = await fetch('/api/trainers');
+      if (response.ok) {
+        const data = await response.json();
+        setTrainers(data);
+      }
+    } catch (error) {
+      console.error("Error fetching trainers:", error);
+    }
+  };
 
   return (
     <div className="max-w-7xl mx-auto my-8">

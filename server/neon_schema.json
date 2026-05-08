@@ -1,0 +1,136 @@
+{
+  "users": {
+    "columns": [
+      "id (uuid)",
+      "created_at (timestamp with time zone)",
+      "last_name (text)",
+      "email (text)",
+      "address (text)",
+      "zip (text)",
+      "role (text)",
+      "phone_number (text)",
+      "full_name (text)",
+      "first_name (text)"
+    ]
+  },
+  "addresses": {
+    "columns": [
+      "id (uuid)",
+      "user_id (uuid)",
+      "created_at (timestamp with time zone)",
+      "label (text)",
+      "address (text)",
+      "pincode (text)"
+    ]
+  },
+  "orders": {
+    "columns": [
+      "id (bigint)",
+      "created_at (timestamp with time zone)",
+      "product_id (bigint)",
+      "price (numeric)",
+      "quantity (integer)",
+      "total_price (numeric)",
+      "status (text)",
+      "product_title (text)",
+      "customer_name (text)",
+      "customer_email (text)",
+      "customer_phone (text)",
+      "customer_address (text)"
+    ]
+  },
+  "trainers": {
+    "columns": [
+      "id (bigint)",
+      "price (numeric)",
+      "created_at (timestamp with time zone)",
+      "img (text)",
+      "phone (text)",
+      "email (text)",
+      "description (text)",
+      "name (text)",
+      "role (text)"
+    ]
+  },
+  "offerings": {
+    "columns": [
+      "created_at (timestamp with time zone)",
+      "price (numeric)",
+      "discount (numeric)",
+      "id (bigint)",
+      "category (text)",
+      "img (text)",
+      "title (text)",
+      "dsc (text)",
+      "long_dsc (text)"
+    ]
+  },
+  "bookings": {
+    "columns": [
+      "id (bigint)",
+      "price (numeric)",
+      "created_at (timestamp with time zone)",
+      "user_phone (text)",
+      "service_id (text)",
+      "service_title (text)",
+      "service_type (text)",
+      "date_key (text)",
+      "start_date (text)",
+      "end_date (text)",
+      "time (text)",
+      "duration (text)",
+      "user_name (text)",
+      "user_email (text)"
+    ]
+  },
+  "job_applications": {
+    "columns": [
+      "id (bigint)",
+      "age (integer)",
+      "created_at (timestamp with time zone)",
+      "gender (text)",
+      "mobile (text)",
+      "email (text)",
+      "name (text)",
+      "status (text)"
+    ]
+  },
+  "products": {
+    "columns": [
+      "id (bigint)",
+      "price (numeric)",
+      "discount (numeric)",
+      "created_at (timestamp with time zone)",
+      "category (text)",
+      "title (text)",
+      "dsc (text)",
+      "img (text)"
+    ]
+  },
+  "contact_messages": {
+    "columns": [
+      "id (bigint)",
+      "created_at (timestamp with time zone)",
+      "name (text)",
+      "email (text)",
+      "phone (text)",
+      "message (text)"
+    ]
+  },
+  "subscribers": {
+    "columns": [
+      "id (integer)",
+      "created_at (timestamp with time zone)",
+      "email (character varying)"
+    ]
+  },
+  "subscriber_updates": {
+    "columns": [
+      "id (integer)",
+      "scheduled_date (timestamp with time zone)",
+      "created_at (timestamp with time zone)",
+      "info (text)",
+      "status (character varying)"
+    ]
+  }
+}

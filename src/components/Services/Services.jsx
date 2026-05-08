@@ -13,10 +13,20 @@ const Services = () => {
   const visibleCount = 3;
 
   useEffect(() => {
-    fetch('/services.json')
+    fetch('/api/offerings?category=service')
       .then(res => res.json())
-      .then(data => setServiceData(data))
-      .catch(err => console.error(err));
+      .then(data => {
+        if (Array.isArray(data)) {
+          setServiceData(data);
+        } else {
+          console.error('API did not return an array:', data);
+          setServiceData([]);
+        }
+      })
+      .catch(err => {
+        console.error('Error fetching services:', err);
+        setServiceData([]);
+      });
   }, []);
 
   const handlePrev = () => {

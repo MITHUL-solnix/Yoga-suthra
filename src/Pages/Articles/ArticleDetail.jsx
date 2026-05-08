@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 const ArticleDetail = () => {
   const { slug } = useParams();
-  useEffect(()=>{Aos.init({duration:600})},[])
+  useEffect(() => { Aos.init({ duration: 600 }) }, [])
 
   const article = articles.find(a => a.slug === slug);
 
@@ -29,7 +29,7 @@ const ArticleDetail = () => {
         <img src={article.image} alt={article.title} className="w-full h-64 object-cover" />
       </div>
 
-      <div data-aos="fade-up" className="prose prose-neutral max-w-none text-neutral-800" dangerouslySetInnerHTML={{ __html: article.content }} />
+      <div data-aos="fade-up" className="article-content max-w-none text-neutral-800" dangerouslySetInnerHTML={{ __html: article.content }} />
 
       <div className="mt-8">
         <Link to="/articles" className="px-4 py-2 rounded bg-brand text-white">Back to Articles</Link>

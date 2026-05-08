@@ -9,9 +9,9 @@ import 'aos/dist/aos.css'
 import { useEffect } from "react";
 
 const Login = () => {
-    useEffect(()=>{
-        Aos.init({duration:1000})
-    },[])
+    useEffect(() => {
+        Aos.init({ duration: 1000 })
+    }, [])
     const { logIn, googleSignIn } = useContext(AuthContext);
     const location = useLocation();
     console.log(location);
@@ -25,35 +25,54 @@ const Login = () => {
         setLoginError('')
         setLoginSuccess('')
         e.preventDefault()
-        const name = e.target.name.value;
+
         const email = e.target.email.value;
         const password = e.target.password.value;
         // console.log(name, email, password);
         logIn(email, password)
-            .then(result => {
+            .then(async result => {
                 console.log(result);
                 // alert('Login Successfully')
                 swal("Success!", "Login Successfully", "success")
-                navigate(location?.state ? location.state : '/')
+                
+                try {
+                    const res = await fetch(`http://localhost:4242/api/users/role?email=${result.user.email}`);
+                    const dbData = await res.json();
+                    if (dbData.role === 'admin') {
+                        navigate('/admin');
+                    } else {
+                        navigate(location?.state ? location.state : '/');
+                    }
+                } catch (err) {
+                    navigate(location?.state ? location.state : '/');
+                }
                 return
 
             })
             .catch(error => {
                 console.log(error);
-                if (error.message) {
-                    setLoginError("Password doesn't match")
-                    return
-                }
+                setLoginError(error.message || "An unexpected error occurred during login");
             })
     }
 
     const handelGoogleSignIn = () => {
         console.log('click google');
         googleSignIn()
-            .then(result => {
+            .then(async result => {
                 console.log(result);
                 swal("Success!", "Login Successfully", "success")
-                navigate(location?.state ? location.state : '/')
+                
+                try {
+                    const res = await fetch(`http://localhost:4242/api/users/role?email=${result.user.email}`);
+                    const dbData = await res.json();
+                    if (dbData.role === 'admin') {
+                        navigate('/admin');
+                    } else {
+                        navigate(location?.state ? location.state : '/');
+                    }
+                } catch (err) {
+                    navigate(location?.state ? location.state : '/');
+                }
                 return
             })
             .fatch(error => {
@@ -70,9 +89,7 @@ const Login = () => {
                     <div data-aos="fade-up-right" className="shadow-md rounded-lg">
                         <h1 className="text-2xl font-bold text-gray-400 mt-4 text-center">Please Login & Access Yoga Service</h1>
                         <form onSubmit={handelSignIn} className="card-body px-4 ">
-                            <div className="form-control">
-                                <input type="text" name="name" placeholder="Name" className="input w-full input-bordered rounded-full" required />
-                            </div>
+
                             <div className="form-control">
                                 <input type="email" name="email" placeholder="Email" className="input input-bordered rounded-full my-4" required />
                             </div>

@@ -7,6 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       "/api": "http://localhost:4242",
+      "/uploads": "http://localhost:4242",
     },
   },
 });

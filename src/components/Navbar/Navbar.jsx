@@ -1,10 +1,14 @@
 import { useContext } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { AuthContext } from "../../Providers/AuthProvider";
+import { useCart } from "../../Providers/CartProvider";
+
+import { ShoppingCart } from "lucide-react";
 import swal from "sweetalert";
 
 const Navbar = () => {
-  const { user, logOut } = useContext(AuthContext);
+  const { user, isAdmin, logOut } = useContext(AuthContext);
+  const { cartCount, toggleCart } = useCart();
   console.log(user);
 
   const handelLogout = () => {
@@ -22,8 +26,8 @@ const Navbar = () => {
     isPending
       ? "pending"
       : isActive
-      ? "px-3 py-2 rounded-full font-bold text-neutral-900"
-      : "px-3 py-2 text-neutral-800";
+        ? "px-3 py-2 rounded-full font-bold text-neutral-900"
+        : "px-3 py-2 text-neutral-800";
 
   const home = (
     <NavLink to="/" className={linkClass}>
@@ -94,12 +98,21 @@ const Navbar = () => {
                   tabIndex={0}
                   className="menus menu-sm dropdown-content text-neutral-800 py-4 z-[10] rounded-3xl -left-20 shadow-2xl glass-card backdrop-blur-2xl"
                 >
-                  <li className="text-xl px-3">{home}</li>
-                  <li className="text-xl px-3">{shop}</li>
-                  <li className="text-xl px-3">{trainer}</li>
-                  <li className="text-xl px-3">{classes}</li>
-                  <li className="text-xl px-3">{yogasuthra}</li>
-                  <li className="text-xl px-3">{booking }</li>
+                  {!isAdmin && (
+                    <>
+                      <li className="text-xl px-3">{home}</li>
+                      <li className="text-xl px-3">{shop}</li>
+                      <li className="text-xl px-3">{trainer}</li>
+                      <li className="text-xl px-3">{classes}</li>
+                      <li className="text-xl px-3">{yogasuthra}</li>
+                      <li className="text-xl px-3">{booking}</li>
+                    </>
+                  )}
+                  {isAdmin && (
+                    <li className="text-xl px-3 text-red-500">
+                      <Link to="/admin">ADMIN</Link>
+                    </li>
+                  )}
 
 
                   {user ? (
@@ -127,17 +140,29 @@ const Navbar = () => {
 
             <div className="navbar-center hidden lg:flex">
               <ul className="menu-horizontal flex items-center px-4 gap-6 lg:gap-10 text-neutral-900 font-bold tracking-tight">
-                <li className="hover:text-brand transition-colors">{home}</li>
-                <li className="hover:text-brand transition-colors">{shop}</li>
-                <li className="hover:text-brand transition-colors">{trainer}</li>
-                <li className="hover:text-brand transition-colors">{classes}</li>
-                <li className="hover:text-brand transition-colors">{yogasuthra}</li>
-                <li className="hover:text-brand transition-colors">{booking}</li>
+                {/* Cart Icon for Desktop */}
+
+                {!isAdmin && (
+                  <>
+                    <li className="hover:text-brand transition-colors">{home}</li>
+                    <li className="hover:text-brand transition-colors">{shop}</li>
+                    <li className="hover:text-brand transition-colors">{trainer}</li>
+                    <li className="hover:text-brand transition-colors">{classes}</li>
+                    <li className="hover:text-brand transition-colors">{yogasuthra}</li>
+                    <li className="hover:text-brand transition-colors">{booking}</li>
+                  </>
+                )}
+
 
 
                 {user ? (
                   <div className="flex items-center gap-4 ml-6">
-                    <div className="avatar online">
+                    {isAdmin && (
+                      <li className="hover:text-brand transition-colors">
+                        <Link to="/admin">ADMIN</Link>
+                      </li>
+                    )}
+                    <Link to="/profile" className="avatar online cursor-pointer hover:scale-110 transition-transform">
                       <div className="w-10 squircle-sm ring ring-brand ring-offset-base-100 ring-offset-2">
                         <img
                           src={
@@ -148,8 +173,8 @@ const Navbar = () => {
                           alt=""
                         />
                       </div>
-                    </div>
-                    
+                    </Link>
+
                     <Link
                       onClick={handelLogout}
                       className="py-2 px-5 rounded-full font-bold bg-brand text-white hover:bg-brand-dark transition-all transform hover:scale-105 active:scale-95 shadow-lg shadow-brand/20"

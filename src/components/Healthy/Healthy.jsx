@@ -1,6 +1,7 @@
+import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import Aos from "aos";
 import 'aos/dist/aos.css'
-import { useEffect } from "react";
 
 const Healthy = () => {
     useEffect(() => {
@@ -91,7 +92,7 @@ const Healthy = () => {
                             <h4 className="text-xl font-semibold text-gray-100 pt-4">
                                 llentesque aliquet sed magna consequat venenatis. Ut fermentum viverra porta. Nullam dui
                             </h4>
-                            <button className="bg-white text-gray-500 outline-none mt-5 hover:text-white hover:bg-coral transition duration-300 delay-150 hover:delay-300	 rounded-full py-2 px-4 text-md">View All Collections</button>
+                            <Link to="/shop#premium-oils" className="bg-white text-gray-500 inline-block focus:outline-none mt-5 hover:text-white hover:bg-coral transition duration-300 delay-150 hover:delay-300	 rounded-full py-2 px-4 text-md">View All Collections</Link>
 
                         </div>
                     </div>

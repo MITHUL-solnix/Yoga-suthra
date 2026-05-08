@@ -15,14 +15,14 @@ import { useEffect } from "react";
 
 
 const Register = () => {
-    useEffect(()=>{
-        Aos.init({duration:1000})
-    },[])
+    useEffect(() => {
+        Aos.init({ duration: 1000 })
+    }, [])
 
     const { createUser } = useContext(AuthContext);
     const [registerError, setRegisterError] = useState()
     const [passwordError, setSetPasswordError] = useState()
-    const [upperCaseErr, setUpperCaseErr ] = useState()
+    const [upperCaseErr, setUpperCaseErr] = useState()
     const [success, setSuccess] = useState('')
 
 
@@ -30,12 +30,12 @@ const Register = () => {
     const handelRegister = (e) => {
         e.preventDefault()
         // reset error 
-        
+
         setRegisterError('');
         setSuccess('');
         setSetPasswordError('')
         setUpperCaseErr('')
-        
+
         const displayName = e.target.name.value;
         const email = e.target.email.value;
         const password = e.target.password.value;
@@ -44,14 +44,14 @@ const Register = () => {
             // Password is too short
             console.log('Password at least 6 characters');
             setSetPasswordError('Password at least 6 characters');
-            return; 
+            return;
         } else if ((/^(?![A-Z])[^!@#$%^&*()_+{}\[\]:;<>,.?~\\\/]*$/.test(password))) {
             setUpperCaseErr(' At least one uppercase(A-Z) and Special Character');
-            return; 
+            return;
         }
-        
-        
-       
+
+
+
 
         createUser(email, password, displayName)
             .then(result => {
@@ -60,13 +60,8 @@ const Register = () => {
                 return
             })
             .catch(error => {
-                // setRegisterError(error.message);
-                // setRegisterError(error.message)
-                if(error.message){
-                    setRegisterError('Already Register')
-                    return
-                }
-
+                console.log(error);
+                setRegisterError(error.message || "An unexpected error occurred during registration");
             })
     }
 
@@ -94,23 +89,23 @@ const Register = () => {
                                 <h1 className="text-sm p-2">Forget Password</h1>
                                 {/* Display the error message */}
                                 {registerError && (
-                                    <div className="text-red-500 font-bold text-center my-2">      
-                                          {registerError}
+                                    <div className="text-red-500 font-bold text-center my-2">
+                                        {registerError}
                                     </div>
                                 )}
                                 {upperCaseErr && (
-                                    <div className="text-red-500 font-bold text-center my-2">      
-                                          {upperCaseErr}
+                                    <div className="text-red-500 font-bold text-center my-2">
+                                        {upperCaseErr}
                                     </div>
                                 )}
                                 {passwordError && (
-                                    <div className="text-red-500 font-bold text-center my-2">      
-                                          {passwordError}
+                                    <div className="text-red-500 font-bold text-center my-2">
+                                        {passwordError}
                                     </div>
                                 )}
                                 {success && (
-                                    <div className="text-green-500 font-bold text-center my-2">      
-                                         {success}  
+                                    <div className="text-green-500 font-bold text-center my-2">
+                                        {success}
                                     </div>
                                 )}
                                 <div className="flex justify-center">
